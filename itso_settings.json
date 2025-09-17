@@ -1,0 +1,35 @@
+{
+    "main": {
+        "total_labor": "1000",
+        "effective_fund": "1700"
+    },
+    "labor": {
+        "cold_days": "90",
+        "warm_days": "60",
+        "norm_labor": "100",
+        "distance": "150",
+        "cold_coef": "1.2",
+        "warm_coef": "1.1",
+        "production_coef": "1.0",
+        "itso_list": []
+    },
+    "time_fund": {
+        "days_in_year": "365",
+        "days_off": "104",
+        "work_hours": "8",
+        "combat_training": "120",
+        "daily_activities": "80",
+        "special_duties": "160",
+        "vacation": "240"
+    },
+    "coefficients": {
+        "equipment_coef": "1.0",
+        "electrical_coef": "1.2",
+        "commissioning_coef": "1.0",
+        "electrostatic_coef": "1.0",
+        "explosion_coef": "1.0",
+        "height_coef": "1.0",
+        "confined_coef": "1.0",
+        "special_suit_coef": "1.0"
+    }
+}
